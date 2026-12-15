@@ -41,8 +41,7 @@
 
 ### Spotify Now Playing
 <div align="center">
-  <!-- Ganti GANTI_DENGAN_UID_KAMU dengan UID dari spotify-github-profile.kittinanx.com/api/login -->
-  <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=GANTI_DENGAN_UID_KAMU&redirect=true">
-    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=GANTI_DENGAN_UID_KAMU&cover_image=true&theme=novatorem&show_offline=false&background_color=121212&interchange=false&bar_color=ffffff&bar_color_cover=false" />
+  <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=317a7on2xn5to53hirxvxbfkssjy&redirect=true">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=317a7on2xn5to53hirxvxbfkssjy&cover_image=true&theme=novatorem&show_offline=false&background_color=121212&interchange=false&bar_color=ffffff&bar_color_cover=false" />
   </a>
 </div>
