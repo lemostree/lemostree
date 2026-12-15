@@ -1,8 +1,9 @@
 <div align="center">
 
   <!-- TYPING SVG -->
+<!-- TYPING SVG -->
   <a href="https://github.com/lemostree">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=E5E7EB¢er=true&vCenter=true&width=450&lines=lemostree;informatics+student+%E2%80%A2+developer;building+code+%26+capturing+moments" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=E5E7EB&center=true&vCenter=true&width=450&lines=lemostree;informatics+student+-+developer;building+code+and+capturing+moments" alt="Typing SVG" />
   </a>
 
   <br/>
