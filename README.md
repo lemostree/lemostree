@@ -1,47 +1,40 @@
 <div align="center">
 
-  <!-- 1. TYPING SVG -->
+  <!-- TYPING SVG -->
   <a href="https://github.com/lemostree">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=E5E7EB&center=true&vCenter=true&width=500&lines=Hi%2C+I'm+Tree+(lemostree);Informatics+Student+%7C+Developer;Building+code+%26+capturing+moments" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=E5E7EB¢er=true&vCenter=true&width=450&lines=lemostree;informatics+student+%E2%80%A2+developer;building+code+%26+capturing+moments" alt="Typing SVG" />
   </a>
 
   <br/>
 
-  <!-- 2. VISITOR COUNTER -->
-  <img src="https://komarev.com/ghpvc/?username=lemostree&label=Profile%20Views&color=1f2937&style=flat-square" alt="Profile Views" />
-
-</div>
-
----
-
-### Pac-Man Contribution Graph
-<div align="center">
+  <!-- PAC-MAN GRAPH -->
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lemostree/lemostree/output/pacman-contribution-graph-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/lemostree/lemostree/output/pacman-contribution-graph.svg">
     <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/lemostree/lemostree/output/pacman-contribution-graph.svg">
   </picture>
-</div>
 
----
+  <br/><br/>
 
-### GitHub Stats & Streak
-<div align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=lemostree&show_icons=true&theme=transparent&hide_border=true&title_color=ffffff&text_color=9ca3af&icon_color=ffffff" />
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lemostree&layout=compact&theme=transparent&hide_border=true&title_color=ffffff&text_color=9ca3af" />
-</div>
+  <!-- STATS & LANGUAGES (SEJAJAR) -->
+  <img height="145" src="https://github-readme-stats.vercel.app/api?username=lemostree&show_icons=true&hide_title=true&hide_rank=true&theme=transparent&hide_border=true&text_color=9ca3af&icon_color=e5e7eb" />
+  <img height="145" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lemostree&layout=compact&hide_title=true&theme=transparent&hide_border=true&text_color=9ca3af" />
 
-<br/>
+  <br/><br/>
 
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=lemostree&theme=transparent&hide_border=true&ring=ffffff&fire=ffffff&currStreakLabel=ffffff&sideLabels=9ca3af&dates=9ca3af" alt="GitHub Streak" />
-</div>
+  <!-- STREAK (FULL MONOKROM) -->
+  <img height="145" src="https://github-readme-streak-stats.herokuapp.com/?user=lemostree&theme=transparent&hide_border=true&stroke=30363d&ring=e5e7eb&fire=e5e7eb&currStreakNum=ffffff&sideNums=e5e7eb&currStreakLabel=9ca3af&sideLabels=9ca3af&dates=6b7280" alt="GitHub Streak" />
 
----
+  <br/><br/>
 
-### Spotify Now Playing
-<div align="center">
+  <!-- SPOTIFY NOW PLAYING -->
   <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=317a7on2xn5to53hirxvxbfkssjy&redirect=true">
-    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=317a7on2xn5to53hirxvxbfkssjy&cover_image=true&theme=novatorem&show_offline=false&background_color=121212&interchange=false&bar_color=ffffff&bar_color_cover=false" />
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=317a7on2xn5to53hirxvxbfkssjy&cover_image=true&theme=novatorem&show_offline=false&background_color=0d1117&interchange=false&bar_color=e5e7eb&bar_color_cover=false" />
   </a>
+
+  <br/><br/>
+
+  <!-- VISITOR COUNTER -->
+  <img src="https://komarev.com/ghpvc/?username=lemostree&label=views&color=0d1117&style=flat-square" alt="Profile Views" />
+
 </div>
